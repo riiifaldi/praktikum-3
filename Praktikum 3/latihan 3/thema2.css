@@ -1,0 +1,102 @@
+h1 {
+    margin: 0;
+    font-size: 18px;
+}
+
+h1, h3 {
+    text-align: center;
+    color: #ffffff;
+}body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #31013f;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #b62fe3;
+    color: #f0E3E4;
+    text-align: center;
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    display: inline;
+    margin: 0 10px;
+}
+
+main {
+    padding: 15px 20px;
+    background-color: #ffffff;
+}
+
+footer {
+    background-color: #31013f;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+}
+
+a {
+    color: #ffff00;
+    text-decoration: none;
+}
+
+a:visited {
+    color: #ffff00;
+}
+
+a:hover {
+    color: #ff0000;
+    text-decoration: none;
+}
+
+a:active {
+    color: #00ff00;
+}
+
+p {
+    text-align: justify;
+    color: #000000;
+    line-height: 1.4;
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+#para1 {
+    text-align: justify;
+    color: #000000;
+}
+
+.para2 {
+    text-align: justify;
+    color: #000000;
+}
+
+h2 {
+    text-align: center;
+    color: #0000ff;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+span#para1 {
+    text-align: justify;
+    color: #000000;
+    display: block;
+    margin-top: 10px;
+    font-size: 12px;
+}
